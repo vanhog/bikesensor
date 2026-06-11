@@ -22,3 +22,7 @@ data/
 .pioenvs/
 .piolibdeps/
 .vscode/
+
+*.jpg
+*.jpeg
+*avif
